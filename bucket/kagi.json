@@ -1,12 +1,12 @@
 {
-  "version": "0.24.3",
+  "version": "0.25.0",
   "description": "Agent-native Rust CLI for Kagi subscribers with JSON-first output.",
   "homepage": "https://github.com/Microck/kagi-cli",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Microck/kagi-cli/releases/download/v0.24.3/kagi-v0.24.3-x86_64-pc-windows-msvc.zip",
-      "hash": "8caca1719ef8ec98f0672be8a9f1cca113dab9da96a3bd4cec351379e0aa3fdb"
+      "url": "https://github.com/Microck/kagi-cli/releases/download/v0.25.0/kagi-v0.25.0-x86_64-pc-windows-msvc.zip",
+      "hash": "934f199855be6cfbae226b72b7c218031075f24668f7c1c89b597ba1012daf7c"
     }
   },
   "bin": "kagi.exe",
